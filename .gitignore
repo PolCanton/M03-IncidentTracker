@@ -1,0 +1,15 @@
+# Entorn virtual
+.venv/
+env/
+venv/
+
+# Arxius compilats de Python
+*.pyc
+__pycache__/
+
+# Secrets i variables d'entorn
+.env
+
+# Configuració d'IDE (VSCode, PyCharm)
+.vscode/
+.idea/
